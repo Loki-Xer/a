@@ -1,0 +1,86 @@
+Prompt: Optimize and Simplify the Entire Codebase Without Changing Anything
+
+Analyze my entire project and make it as lightweight, clean, maintainable, and efficient as possible.
+
+Main Goal
+
+Reduce the number of npm packages, unnecessary functions, files, code duplication, and overall project complexity while preserving the existing application exactly as it is.
+
+Strict Rules — Do Not Break These
+
+1. Do not change the UI. Keep the exact same design, layout, colors, fonts, spacing, animations, buttons, forms, icons, responsiveness, and user experience.
+2. Do not change any functionality. Every existing feature, page, API, route, interaction, validation, and workflow must continue working exactly as before.
+3. Do not remove required features. Remove only genuinely unused, redundant, or unnecessary code.
+4. Do not rewrite the entire project unnecessarily. Prefer small, safe, targeted refactoring.
+5. Do not change the technology stack or introduce unnecessary new dependencies.
+
+Optimization Tasks
+
+1. Reduce npm Dependencies
+
+- Inspect "package.json" and the lockfile.
+- Identify unused, duplicate, redundant, and unnecessary npm packages.
+- Remove packages only after verifying that the project does not require them directly or indirectly.
+- Replace simple utility packages with native JavaScript or Node.js functionality when safe.
+- Avoid adding new dependencies unless absolutely necessary.
+- Preserve compatible package versions and ensure installation and builds still work.
+
+2. Reduce Unnecessary Files
+
+- Find unused components, utilities, helper files, duplicate files, obsolete scripts, and abandoned code.
+- Merge small, closely related files only when doing so improves maintainability without creating tightly coupled or oversized files.
+- Keep all necessary configuration files, environment files, assets, routes, database files, and deployment files.
+- Do not delete files merely because they appear unused; verify their references, dynamic imports, and runtime usage first.
+
+3. Reduce Unnecessary Functions
+
+- Identify duplicate functions, unused helpers, repeated logic, unnecessary wrappers, and overly complicated implementations.
+- Reuse existing functions where appropriate.
+- Replace complicated code with simpler native implementations when the behavior remains identical.
+- Preserve function signatures, exports, imports, event handlers, API contracts, and error-handling behavior wherever required.
+
+4. Improve Performance and Code Quality
+
+- Remove dead code, redundant calculations, unnecessary re-renders, repeated operations, and avoidable processing.
+- Optimize imports and database queries where applicable.
+- Improve memory usage and resource cleanup.
+- Keep the code readable, consistent, and easy to maintain.
+- Avoid premature optimization or unnecessary architectural changes.
+
+5. Preserve Existing Integrations
+
+- Keep authentication, authorization, database operations, API endpoints, environment variables, external services, and deployment configurations working.
+- Do not expose API keys, secrets, tokens, or sensitive environment variables.
+- Do not change existing data structures or database schemas unless absolutely necessary and explicitly justified.
+
+Required Workflow
+
+1. Inspect the complete project structure and understand how its files, functions, dependencies, and features connect.
+2. Establish a baseline by running the available tests, build, and other relevant checks.
+3. Create a list of proposed removals and simplifications, verifying each item before modifying it.
+4. Apply the smallest safe changes first.
+5. Update "package.json" and the lockfile consistently when removing dependencies.
+6. Run tests, linting, type checks, builds, and relevant functionality checks after the changes.
+7. Check for broken imports, missing files, runtime errors, and regressions.
+8. Compare the resulting UI and behavior against the original wherever visual and functional testing is available.
+9. If any change breaks existing behavior, revert or fix that change before proceeding.
+
+Final Requirements
+
+- Preserve 100% of the existing UI and intended functionality.
+- Minimize unnecessary npm packages, functions, files, and duplicated code.
+- Do not sacrifice readability, security, reliability, or maintainability just to reduce file or line counts.
+- Do not use fake implementations, placeholders, or shortcuts that silently remove functionality.
+- Do not claim a feature works unless it has been verified.
+- Do not stop after providing recommendations; implement the safe optimizations directly in the project.
+
+At the end, provide a concise report containing:
+
+- npm packages removed and why.
+- Files removed or merged and why.
+- Functions removed or simplified and why.
+- Performance and maintainability improvements.
+- Tests and build checks completed, including their actual results.
+- Any remaining risks or optimizations that require manual approval.
+
+Final instruction: This is a code optimization task, not a redesign or feature-development task. Keep the application visually and functionally identical. Change only what is necessary to make the existing codebase simpler, lighter, and more efficient. If an optimization cannot be proven safe, leave it unchanged.
